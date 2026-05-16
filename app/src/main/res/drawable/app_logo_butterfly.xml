@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Soft Glow Background -->
+    <path
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:fillColor="@color/primary_pink_light" />
+
+    <!-- Butterfly/Flower Wings (Transformation) -->
+    <path
+        android:pathData="M50,55 C40,40 20,40 20,60 C20,75 35,80 50,70 C65,80 80,75 80,60 C80,40 60,40 50,55 Z"
+        android:fillColor="@color/primary_pink" />
+
+    <path
+        android:pathData="M50,55 C45,45 35,45 30,55 C25,65 35,70 50,65 C65,70 75,65 70,55 C65,45 55,45 50,55 Z"
+        android:fillColor="@color/primary_pink_dark" />
+
+    <!-- Central Body/Progress Sun -->
+    <path
+        android:pathData="M50,45m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"
+        android:fillColor="@color/accent_gold" />
+
+    <!-- Antennae of Aspiration -->
+    <path
+        android:pathData="M46,38 C44,30 40,30 38,32"
+        android:strokeWidth="2"
+        android:strokeColor="@color/accent_gold_dark"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,38 C56,30 60,30 62,32"
+        android:strokeWidth="2"
+        android:strokeColor="@color/accent_gold_dark"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+</vector>

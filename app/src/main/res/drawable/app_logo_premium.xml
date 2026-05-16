@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Subtle Background Circle -->
+    <path
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:fillColor="@color/primary_pink_light" />
+
+    <!-- Stem of Growth (Unnati) -->
+    <path
+        android:pathData="M50,80c0,-15 5,-25 15,-35"
+        android:strokeWidth="4"
+        android:strokeColor="@color/primary_pink"
+        android:strokeLineCap="round" />
+
+    <!-- Stylized Leaf/Profile (Shakti) -->
+    <path
+        android:pathData="M65,45c8,-8 5,-20 -5,-25c-10,-5 -15,5 -15,15c0,10 10,15 20,10z"
+        android:fillColor="@color/primary_pink_dark" />
+
+    <!-- The Golden Sun (Prosperity) -->
+    <path
+        android:pathData="M30,35m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"
+        android:fillColor="@color/accent_gold" />
+
+    <!-- Connecting Sparkle -->
+    <path
+        android:pathData="M30,22l1,3l3,1l-3,1l-1,3l-1,-3l-3,-1l3,-1z"
+        android:fillColor="@color/accent_gold_dark" />
+
+</vector>

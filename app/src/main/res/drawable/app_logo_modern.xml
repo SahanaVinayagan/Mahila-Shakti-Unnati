@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background Layer -->
+    <path
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0"
+        android:fillColor="@color/slate_50" />
+
+    <!-- Left Synergistic Arc -->
+    <path
+        android:pathData="M45,30 C30,30 25,45 25,60 C25,75 35,80 45,80 C45,70 40,65 40,55 C40,45 45,40 50,40"
+        android:fillColor="@color/primary_pink"
+        android:fillAlpha="0.8" />
+
+    <!-- Right Synergistic Arc -->
+    <path
+        android:pathData="M55,30 C70,30 75,45 75,60 C75,75 65,80 55,80 C55,70 60,65 60,55 C60,45 55,40 50,40"
+        android:fillColor="@color/primary_pink_dark"
+        android:fillAlpha="0.9" />
+
+    <!-- Central Rising Core -->
+    <path
+        android:pathData="M50,40 C55,40 60,45 60,55 C60,65 55,75 50,85 C45,75 40,65 40,55 C40,45 45,40 50,40"
+        android:fillColor="@color/accent_gold" />
+
+    <!-- Top Sparkle of Aspiration -->
+    <path
+        android:pathData="M50,15 L52,22 L59,24 L52,26 L50,33 L48,26 L41,24 L48,22 Z"
+        android:fillColor="@color/accent_gold_dark" />
+
+</vector>

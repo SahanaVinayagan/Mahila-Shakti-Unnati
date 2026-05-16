@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Premium Purple Gradient Base (Simulated) -->
+    <path
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="@color/premium_purple" />
+
+    <!-- Inner Golden Ring -->
+    <path
+        android:pathData="M50,50m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:strokeWidth="1"
+        android:strokeColor="@color/accent_gold"
+        android:fillColor="#00000000" />
+
+    <!-- Stylized 'M' & 'S' Intersection (Mahila Shakti) -->
+    <path
+        android:pathData="M30,65 L30,45 C30,35 40,30 50,45 C60,30 70,35 70,45 L70,65"
+        android:strokeWidth="5"
+        android:strokeColor="@color/premium_gold_light"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Rising Sun / Unnati Dot -->
+    <path
+        android:pathData="M50,25m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"
+        android:fillColor="@color/accent_gold" />
+
+    <!-- Decorative Bottom Arc -->
+    <path
+        android:pathData="M35,75 Q50,82 65,75"
+        android:strokeWidth="2"
+        android:strokeColor="@color/accent_gold"
+        android:strokeLineCap="round" />
+
+</vector>

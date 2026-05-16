@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Clean Circular Base -->
+    <path
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="@color/primary_pink_light" />
+
+    <!-- Radiant Glow -->
+    <path
+        android:pathData="M50,25l2,6l6,2l-6,2l-2,6l-2,-6l-6,-2l6,-2z"
+        android:fillColor="@color/accent_gold" />
+
+    <!-- Three Figures representing Unity/Group -->
+    <!-- Left Figure -->
+    <path
+        android:pathData="M35,45m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"
+        android:fillColor="@color/primary_pink" />
+    <path
+        android:pathData="M25,75c0,-10 4,-18 10,-18s10,8 10,18"
+        android:fillColor="@color/primary_pink" />
+
+    <!-- Right Figure -->
+    <path
+        android:pathData="M65,45m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"
+        android:fillColor="@color/primary_pink" />
+    <path
+        android:pathData="M55,75c0,-10 4,-18 10,-18s10,8 10,18"
+        android:fillColor="@color/primary_pink" />
+
+    <!-- Center Figure (Empowered Leader) -->
+    <path
+        android:pathData="M50,40m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"
+        android:fillColor="@color/primary_pink_dark" />
+    <path
+        android:pathData="M38,78c0,-12 6,-22 12,-22s12,10 12,22"
+        android:fillColor="@color/primary_pink_dark" />
+
+    <!-- Decorative Bottom Arc -->
+    <path
+        android:pathData="M20,85c20,5 40,5 60,0"
+        android:strokeWidth="2"
+        android:strokeColor="@color/accent_gold"
+        android:strokeLineCap="round" />
+
+</vector>

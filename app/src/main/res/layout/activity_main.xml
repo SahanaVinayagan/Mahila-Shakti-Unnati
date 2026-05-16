@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/slate_50">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/app_logo_pink"
+                android:layout_gravity="center"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mahila-Shakti Unnati"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/slate_900"
+                android:layout_gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Empowering Women through Savings"
+                android:textColor="@color/slate_500"
+                android:layout_gravity="center"
+                android:layout_marginBottom="48dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDashboard"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Go to Dashboard"
+                android:layout_marginBottom="16dp"
+                app:icon="@drawable/ic_savings"
+                app:iconGravity="textStart"
+                app:cornerRadius="16dp"
+                android:backgroundTint="@color/primary_pink"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMembers"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Member Directory"
+                android:layout_marginBottom="16dp"
+                app:icon="@drawable/ic_user"
+                app:iconGravity="textStart"
+                app:cornerRadius="16dp"
+                android:backgroundTint="@color/primary_pink"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLoans"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Loan Management"
+                android:layout_marginBottom="16dp"
+                app:icon="@drawable/ic_loan"
+                app:iconGravity="textStart"
+                app:cornerRadius="16dp"
+                android:backgroundTint="@color/primary_pink"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGroups"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Group Settings"
+                android:layout_marginBottom="16dp"
+                app:icon="@drawable/ic_group"
+                app:iconGravity="textStart"
+                app:cornerRadius="16dp"
+                android:backgroundTint="@color/primary_pink"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReports"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Generate Reports"
+                app:cornerRadius="16dp"
+                android:textColor="@color/primary_pink"
+                app:strokeColor="@color/primary_pink"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

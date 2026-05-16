@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Pure White Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0h100v100h-100z" />
+
+    <!-- Soft Magenta Foundation Glow -->
+    <path
+        android:fillColor="#FDF2F8"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+
+    <!-- The Prosperity Lotus (Community & Growth) -->
+    <!-- Lower Petals -->
+    <path
+        android:fillColor="#F06292"
+        android:pathData="M50,75c-15,0 -28,-10 -32,-22c8,12 20,18 32,18s24,-6 32,-18c-4,12 -17,22 -32,22z" />
+
+    <!-- The Shakti Silhouettes (Women Power) -->
+    <path
+        android:fillColor="#D81B60"
+        android:pathData="M50,72c0,-20 -10,-25 -15,-35c8,8 15,8 15,0c0,8 7,8 15,0c-5,10 -15,15 -15,35z" />
+
+    <!-- Silhouette Head -->
+    <path
+        android:fillColor="#D81B60"
+        android:pathData="M50,38m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+
+    <!-- The Golden Coin of Unnati (Financial Ledger Core) -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M50,62m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,62m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+
+    <!-- Simplified Rupee Symbol -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M46,62h8v2h-8z M46,59h8v1.5h-8z M50,56v12"
+        android:strokeWidth="1"
+        android:strokeColor="#FFB300" />
+
+    <!-- Radiant Progress Sparkles -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M50,15l2,3l3,2l-3,2l-2,3l-2,-3l-3,-2l3,-2z" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M78,28l1,2.5l2.5,1l-2.5,1l-1,2.5l-1,-2.5l-2.5,-1l2.5,-1z" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M22,28l1,2.5l2.5,1l-2.5,1l-1,2.5l-1,-2.5l-2.5,-1l2.5,-1z" />
+
+</vector>

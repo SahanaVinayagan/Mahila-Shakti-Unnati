@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Premium Multi-Tone Pink Background -->
+    <path
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="50"
+                android:centerY="40"
+                android:gradientRadius="65"
+                android:type="radial">
+                <item android:color="#FFF1F6" android:offset="0.0" />
+                <item android:color="#F8BBD0" android:offset="0.6" />
+                <item android:color="#F06292" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- The Flourishing Shakti (Woman + Growth) -->
+    <!-- Stylized Lotus/Woman Figure in White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,78c-12,0 -22,-10 -22,-25c0,-15 22,-35 22,-35s22,20 22,35c0,15 -10,25 -22,25z" />
+
+    <!-- Face Silhouette Detail (Deep Pink) -->
+    <path
+        android:fillColor="#D81B60"
+        android:pathData="M50,45c-4,0 -7,3 -7,7c0,10 7,18 7,18s7,-8 7,-18c0,-4 -3,-7 -7,-7z" />
+
+    <!-- Rupee Prosperity Core (Gold) -->
+    <path
+        android:pathData="M50,65m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="50"
+                android:centerY="65"
+                android:gradientRadius="9"
+                android:type="radial">
+                <item android:color="#FFD54F" android:offset="0.0" />
+                <item android:color="#FFB300" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized White Rupee Sign -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,65h6v1.2h-6z M47,63h6v1.2h-6z M50,61v8" />
+
+    <!-- Floating Sparks of Progress (Unnati) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M78,28l1.5,3.5l3.5,1.5l-3.5,1.5l-1.5,3.5l-1.5,-3.5l-3.5,-1.5l3.5,-1.5z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M22,28l1,2.5l2.5,1l-2.5,1l-1,2.5l-1,-2.5l-2.5,-1l2.5,-1z" />
+
+    <!-- Elegant Inner Border -->
+    <path
+        android:pathData="M50,50m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0"
+        android:strokeWidth="0.8"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+
+</vector>

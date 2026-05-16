@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Gradient-like Circle -->
+    <path
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="@color/primary_pink_light" />
+
+    <!-- Supporting Hands -->
+    <path
+        android:pathData="M30,75 C30,75 35,85 50,85 C65,85 70,75 70,75"
+        android:strokeWidth="5"
+        android:strokeColor="@color/primary_pink"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- The Flame/Seed of Progress -->
+    <path
+        android:pathData="M50,65 C40,55 40,40 50,30 C60,40 60,55 50,65 Z"
+        android:fillColor="@color/accent_gold" />
+
+    <!-- Radiant Rays -->
+    <path
+        android:pathData="M50,20 L50,10"
+        android:strokeWidth="3"
+        android:strokeColor="@color/accent_gold_dark"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M70,30 L78,22"
+        android:strokeWidth="3"
+        android:strokeColor="@color/accent_gold_dark"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M30,30 L22,22"
+        android:strokeWidth="3"
+        android:strokeColor="@color/accent_gold_dark"
+        android:strokeLineCap="round" />
+
+</vector>

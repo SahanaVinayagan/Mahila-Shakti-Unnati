@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors: Empathetic Pink/Deep Purple -->
+    <color name="primary_pink">#d81b60</color>
+    <color name="primary_pink_dark">#ad1457</color>
+    <color name="primary_pink_light">#fce4ec</color>
+
+    <color name="premium_purple">#6a1b9a</color>
+    <color name="premium_purple_light">#f3e5f5</color>
+
+    <!-- Secondary / Accent: Energetic Orange/Gold -->
+    <color name="accent_gold">#ffb300</color>
+    <color name="accent_gold_dark">#ffa000</color>
+    <color name="premium_gold_light">#fff8e1</color>
+
+    <!-- Neutral / Layout -->
+    <color name="white">#ffffff</color>
+    <color name="slate_50">#f8fafc</color>
+    <color name="slate_100">#f1f5f9</color>
+    <color name="slate_200">#e2e8f0</color>
+    <color name="slate_300">#cbd5e1</color>
+    <color name="slate_400">#94a3b8</color>
+    <color name="slate_500">#64748b</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_800">#1e293b</color>
+    <color name="slate_900">#0f172a</color>
+
+    <!-- Semantic Status -->
+    <color name="success">#22c55e</color>
+    <color name="error">#ef4444</color>
+</resources>

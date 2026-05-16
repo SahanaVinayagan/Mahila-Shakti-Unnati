@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Mahila-Shakti Unnati</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_desc">Secure Login for SHG Admin</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="members">Members</string>
+    <string name="loans">Loans</string>
+    <string name="savings">Savings</string>
+    <string name="reports">Reports</string>
+    <string name="total_savings">Total Group Savings</string>
+    <string name="active_loans">Active Loans</string>
+    <string name="quick_actions">Quick Actions</string>
+
+    <!-- About Screen Strings -->
+    <string name="about_tagline">Empowering Through Digital Inclusion</string>
+    <string name="app_version">v1.0.0</string>
+    <string name="our_vision_title">Our Vision</string>
+    <string name="our_vision_desc">To bridge the digital divide for Self-Help Groups (SHGs) by providing a professional, transparent, and easy-to-use financial management platform. We believe that financial independence is the cornerstone of women\'s empowerment.</string>
+    <string name="impact_areas_title">Impact Areas</string>
+    <string name="community">Community</string>
+    <string name="copyright_text">© 2024 Mahila-Shakti Unnati Initiative</string>
+</resources>

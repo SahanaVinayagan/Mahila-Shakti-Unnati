@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Subtle soft background -->
+    <path
+        android:pathData="M50,50m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0"
+        android:fillColor="#FDF2F5" />
+
+    <!-- Supportive Hand (Shakti) -->
+    <path
+        android:pathData="M30,70 C30,85 70,85 70,70 C70,60 60,55 50,55"
+        android:strokeWidth="6"
+        android:strokeColor="#D81B60"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Growing Sprout (Unnati) -->
+    <path
+        android:pathData="M50,55 L50,35"
+        android:strokeWidth="5"
+        android:strokeColor="#FFB300"
+        android:strokeLineCap="round" />
+
+    <!-- Left Leaf -->
+    <path
+        android:pathData="M50,45 C40,45 35,35 50,35"
+        android:fillColor="#FFB300" />
+
+    <!-- Right Leaf -->
+    <path
+        android:pathData="M50,45 C60,45 65,35 50,35"
+        android:fillColor="#FFB300" />
+
+    <!-- Small Sun/Focus point -->
+    <path
+        android:pathData="M50,20m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"
+        android:fillColor="#FFC107" />
+
+</vector>
